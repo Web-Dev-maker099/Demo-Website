@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse all 12 considered finds from BDS Sellers.">
+  <title>Shop the collection | BDS Sellers</title>
+  <link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-intro"><p class="eyebrow">The BDS collection</p><h1>Shop all</h1><p>Everyday pieces, chosen with care. Browse the full collection below.</p></section>
+    <section class="catalog-section">
+      <div class="catalog-toolbar">
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="filter-controls">
+          <label class="sr-only" for="shop-search">Search products</label>
+          <input id="shop-search" class="search-input" type="search" placeholder="Search products">
+          <label class="sr-only" for="category-filter">Filter by category</label>
+          <select id="category-filter" class="select-input"><option value="">All categories</option></select>
+        </div>
+      </div>
+      <div class="product-grid" id="shop-products"></div>
+      <div class="empty-state" id="shop-empty" hidden><h2>No matches just yet.</h2><p>Try a different search or category.</p></div>
+      <p class="stock-notice">Currently unavailable — All products are out of stock.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
